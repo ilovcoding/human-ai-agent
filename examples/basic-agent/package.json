@@ -1,0 +1,16 @@
+{
+  "name": "@human-ai-agent/basic-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@human-ai-agent/core": "workspace:*",
+    "@human-ai-agent/protocol": "workspace:*",
+    "tsx": "^4.19.0"
+  }
+}
